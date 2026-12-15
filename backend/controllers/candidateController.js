@@ -1,5 +1,5 @@
 
-const Candidate = require('../models/Candidate');
+const Candidate = require('../models/candidate');
 
 // 1. Create a new candidate
 const createCandidate = async (req, res, next) => {
