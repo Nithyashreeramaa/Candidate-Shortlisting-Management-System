@@ -2,3 +2,4 @@
 .env
 .postman/
 postman/
+.postman/globals
